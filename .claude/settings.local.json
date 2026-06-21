@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(npm create *)",
+      "Bash(rm -rf /tmp/ekipman-scaffold)",
+      "Bash(npm install *)",
+      "Bash(node -e \"console.log\\(process.platform\\)\")",
+      "Bash(node scripts/gen-icons.cjs)",
+      "Bash(vercel *)"
+    ]
+  }
+}
